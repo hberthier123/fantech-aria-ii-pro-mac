@@ -1,0 +1,12 @@
+.build/
+dist/
+.DS_Store
+.swiftpm/
+DerivedData/
+xcuserdata/
+.env
+.env.*
+*.p12
+*.pfx
+*.exe
+*.dll
